@@ -1,5 +1,12 @@
-## Hi there 👋
+## Hello, somebody... I am Andy as you can see in my profile.
 
+What do I do?
+Practically nothing.
+
+But I do trying to code myself and have those dreams of becoming more of what I can do right now.
+Still I can't do nothing except coding stuff that I can't finish.
+
+How to reach me... please don't. I can't answer unless I really can't.
 <!--
 **andy-builds/andy-builds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -12,5 +19,5 @@ Here are some ideas to get you started:
 - 💬 Ask me about ...
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+- ⚡ Fun fact: ... 
 -->
